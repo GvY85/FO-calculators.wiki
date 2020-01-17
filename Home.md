@@ -1,7 +1,7 @@
 # FO-calculators
 **Kosten vergelijker BrandNewDay, Meesman, Rabobank, ING, ABN, Binck**
 
-![versie 2.8](https://tweakers.net/ext/f/87FQipxUPYP0kdHeZRWPxeXi/full.png)https://tweakers.net/ext/f/87FQipxUPYP0kdHeZRWPxeXi/full.png
+![versie 2.8](https://tweakers.net/ext/f/87FQipxUPYP0kdHeZRWPxeXi/full.png)
 
 Excel sheet met daarin een vergelijking tussen verschillende aanbieders van indexbeleggen.
 
