@@ -1,1 +1,0 @@
-![](https://tweakers.net/ext/f/87FQipxUPYP0kdHeZRWPxeXi/full.png)
