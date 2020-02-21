@@ -14,6 +14,6 @@ In het voorbeeld wordt bij de fondskosten uitgegaan van de volgende fondsen:
 
 
 
-_Door de manier van berekenen zit er t/m v2.8 in het eindresultaat een fout van 0,027% in het nádeel van Rabo, ING, ABN en Binck._
+_Door de manier van berekenen zit er t/m v2.9 in het eindresultaat een fout van 0,027% in het nádeel van Rabo, ING, ABN en Binck._
 _Het verschil met Meesman en Brandnewday is in de praktijk dus nog een klein beetje groter._
 _ps. als iemand dit weet te fixen, graag :)_
